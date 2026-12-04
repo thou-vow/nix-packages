@@ -41,16 +41,16 @@
     "type": "github",
     "owner": "Faugus",
     "repo": "faugus-launcher",
-    "rev": "59e0035e6c51b466bd8ae9d5301653b3cbcf9038",
-    "narHash": "sha256-EmwQN196wrI5Hrkz4yOryft1KAml4DKhC4O4wHIl5jY=",
-    "lastModified": 1795107755,
+    "rev": "717448d995833602c2136b2562b8d08d0515f037",
+    "narHash": "sha256-1a43XJwGZ3BAdtVbtE3abNBMa3wttkBfUiSC1g3H+nk=",
+    "lastModified": 1796257400,
     "archive": {
-      "hash": "sha256-EHwIiye+PxyvubpFSUy8ObjCM2VGBoJ1UAmUo9up4xw=",
-      "outHash": "sha256-T4XlkIIVou40zRt99LqC1h4IBRyd3lLvMt7MBglsirI="
+      "hash": "sha256-kDkoK5Dn1HCseqYBBpqkE1cLfJL3jW/qN+ZnStCWcxQ=",
+      "outHash": "sha256-8MCeWe1rRcl8Oiwm+adN/RmHcQh+zVUnGfTJ1dzwHXw="
     },
     "public": true,
-    "tag": "2.5.9",
-    "version": "2.5.9"
+    "tag": "2.6.1",
+    "version": "2.6.1"
   },
   "graalvm-oracle-21-aarch64-linux": {
     "type": "fixed",
@@ -99,10 +99,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.zst?lastModified=1795911899&rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg=",
-    "lastModified": 1795911899
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst?lastModified=1796087880&rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+    "lastModified": 1796087880
   },
   "prismlauncher-cracked": {
     "type": "github",
@@ -140,19 +140,19 @@
   },
   "proton-wineland-x86-64-linux": {
     "type": "fixed",
-    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261127/proton-wineland-11.0-20261127-x86_64.tar.xz",
-    "sha256": "sha256-8oCGXXLJrillXGVkup/B2BA15ZCcgRSoSXHZxheSk6Y=",
+    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261202/proton-wineland-11.0-20261202-x86_64.tar.xz",
+    "sha256": "sha256-DUlyDGqhuL8bN8DeJ46/wN63diEurY3iNj04qHs82aI=",
     "unpack": "tarball",
-    "tag": "wineland-11.0-20261127",
-    "version": "11.0-20261127"
+    "tag": "wineland-11.0-20261202",
+    "version": "11.0-20261202"
   },
   "proton-wineland-x86-64-v3-linux": {
     "type": "fixed",
-    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261127/proton-wineland-11.0-20261127-x86_64_v3.tar.xz",
-    "sha256": "sha256-lR4S/2pkxD1ha5HJVexhl+3lBZHegBoLJUIHkgcmzRk=",
+    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261202/proton-wineland-11.0-20261202-x86_64_v3.tar.xz",
+    "sha256": "sha256-UbJU9dWgqDsBTaY117ZhQbOWeYyvNrZwJCwMDnJaMDM=",
     "unpack": "tarball",
-    "tag": "wineland-11.0-20261127",
-    "version": "11.0-20261127"
+    "tag": "wineland-11.0-20261202",
+    "version": "11.0-20261202"
   },
   "semeru-jre-bin-25-x86-64-linux": {
     "type": "fixed",
@@ -166,9 +166,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "cf30607239a0d731da1dae82926d39bc5d210c60",
-    "narHash": "sha256-X7VJW0G+I2L3glAcbgDkzPgXSOMZ2KXo1Rdnm/w3ETk=",
-    "lastModified": 1796066984,
+    "rev": "c13fa67a332494eb085c39b284a0766383fd6064",
+    "narHash": "sha256-b4cnnIxID/tmXyRJsAecDzMNky9jHiXsN7rNgAJ8Vg0=",
+    "lastModified": 1796270030,
     "archive": null,
     "public": true
   },
@@ -176,12 +176,12 @@
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "36bb2486e0426bb2b4bee60f62378aa45f8a74e2",
-    "narHash": "sha256-gd/ELBtxxNGVD6f4pGBsQw3E/Yd6u0qfbZHT2E7NGvQ=",
-    "lastModified": 1795894162,
+    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+    "lastModified": 1796276933,
     "archive": {
-      "hash": "sha256-olafI2hIDPCsNrYF3okUMPeARnhbsticSkzImM+Tu8c=",
-      "outHash": "sha256-QKLw5OQH4f1YbOn1CvGsoWItce60cpi7lWfRVsAcIvU="
+      "hash": "sha256-IwN9U9obRPvfzMvLsJRhBwpgMRbDSq18J52Syk2QJtY=",
+      "outHash": "sha256-ul526tbm6y/yz3dSIzciJqqZl3VUxZSv0qmgyh2nEYE="
     },
     "public": true
   }
