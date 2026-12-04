@@ -108,11 +108,16 @@
     "type": "github",
     "owner": "Diegiwg",
     "repo": "PrismLauncher-Cracked",
-    "rev": "4916ceeb72022b275c9bae8b94518e7c2236027a",
-    "narHash": "sha256-sf7jDftikgpu3++Og2M7sFyYgHEk6c5MCIwWj0pF0CE=",
-    "lastModified": 1793661738,
-    "tag": "11.1.1",
-    "version": "11.1.1"
+    "rev": "3a4fc0127088d3f1cc1064a8f66ea547953f883e",
+    "narHash": "sha256-jFYfU0RmIygXEcUUCQf/qWDb6VcqrkO1AiCM7SlUc0I=",
+    "lastModified": 1796389065,
+    "archive": {
+      "hash": "sha256-XRT1exftXNO+q3kUj4Rz4NBGA2eQ6mD+MUmJqv2S95s=",
+      "outHash": "sha256-TO5LC4b9r819jvb97xNJZ75/HulVnSAoct3M53okgjY="
+    },
+    "public": true,
+    "tag": "12.0.0",
+    "version": "12.0.0"
   },
   "proton-cachyos-x86-64-linux": {
     "type": "fixed",
