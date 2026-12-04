@@ -88,12 +88,12 @@
     "type": "github",
     "owner": "komaruworld",
     "repo": "mocktail",
-    "rev": "e9e1c55bf75d98d04f314b9ab39c7ee4d27a7938",
-    "narHash": "sha256-jchx1p1hnEyrRkZdzrwRQ/AKB3IQU/OZ4gI9mDo5JtM=",
-    "lastModified": 1795945018,
+    "rev": "e3a06df94392483160e7cf803d79ab2d0a786654",
+    "narHash": "sha256-1wL/3DIG6/K7hKGwkc9tljiMWfYbtTl6g3UIcKRFPPY=",
+    "lastModified": 1796416843,
     "archive": {
-      "hash": "sha256-sihNN2+I/iXflyzKt8c1cG0h+vVzbAPnOrlIseUPIjU=",
-      "outHash": "sha256-Wr9f+1of26ZD0XnssBlHLtZeDz52YZWITEBflJTilIw="
+      "hash": "sha256-G4cClMHhSuh0eb9Z8K5HzI6i76e+iZI9BAhNNvKHwHQ=",
+      "outHash": "sha256-lp/E+1LdfFDxFPpHj1m88d364MXV5bhx66/3CqeWZVY="
     },
     "public": true
   },
