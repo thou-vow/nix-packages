@@ -137,11 +137,11 @@
   },
   "proton-ge-x86-64-linux": {
     "type": "fixed",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-16/GE-Proton11-16-x86_64.tar.gz",
-    "sha256": "sha256-3EF+M/5hIW5puuA76hPMDbpilpCcTr/YsWXOYvAc320=",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-17/GE-Proton11-17-x86_64.tar.gz",
+    "sha256": "sha256-LqhWt4WF2iaFgJUAHC9B2q5LQYwCTSaqdS57Jg/pTHg=",
     "unpack": "tarball",
-    "tag": "GE-Proton11-16",
-    "version": "11-16"
+    "tag": "GE-Proton11-17",
+    "version": "11-17"
   },
   "proton-wineland-x86-64-linux": {
     "type": "fixed",
