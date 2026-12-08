@@ -1,9 +1,9 @@
 {
-  inputs,
   lib,
   pkgs,
   self,
   system,
+  tackInputs,
   ...
 }: let
   attuneRust = package:
@@ -59,7 +59,7 @@ in {
   });
 
   luciole-attuned =
-    (pkgs.callPackage "${inputs.luciole}/nix/package.nix" {
+    (pkgs.callPackage "${tackInputs.luciole}/nix/package.nix" {
       stdenv = llvmLtoStdenv;
     }).overrideAttrs (prevAttrs: {
       mesonFlags =
@@ -133,7 +133,7 @@ in {
   });
 
   noctalia-attuned =
-    (pkgs.callPackage "${inputs.noctalia}/nix/package.nix" {
+    (pkgs.callPackage "${tackInputs.noctalia}/nix/package.nix" {
       stdenv = llvmLtoStdenv;
     }).overrideAttrs (prevAttrs: {
       mesonFlags =
@@ -177,7 +177,7 @@ in {
   });
 
   umbriel-attuned =
-    (pkgs.callPackage "${inputs.umbriel}/nix/package.nix" {
+    (pkgs.callPackage "${tackInputs.umbriel}/nix/package.nix" {
       stdenv = llvmLtoStdenv;
     }).overrideAttrs (prevAttrs: {
       mesonFlags =
@@ -193,7 +193,7 @@ in {
     });
 
   xdg-desktop-portal-umbriel-attuned =
-    (pkgs.callPackage "${inputs.xdg-desktop-portal-umbriel}/nix/package.nix" {
+    (pkgs.callPackage "${tackInputs.xdg-desktop-portal-umbriel}/nix/package.nix" {
       stdenv = llvmLtoStdenv;
     }).overrideAttrs (prevAttrs: {
       mesonFlags =

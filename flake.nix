@@ -17,9 +17,7 @@
   };
 
   outputs = {self, ...} @ args: let
-    inputs = import ./.tack {
-      overrides = args.tackOverrides or {};
-    };
+    tackInputs = import ./.tack {overrides = args.tackOverrides or {};};
 
     systems = ["aarch64-linux" "x86_64-linux"];
 
@@ -31,18 +29,18 @@
         xs);
 
     eachSystemArgs = genAttrs systems (system: let
-      pkgs = import inputs.nixpkgs {
+      pkgs = import tackInputs.nixpkgs {
         inherit system;
         config.allowUnfree = true;
       };
     in {
       inherit (pkgs) lib;
-      inherit inputs pkgs self system;
+      inherit pkgs self system tackInputs;
     });
 
     forEachSystem = f: builtins.mapAttrs (_: args: f args) eachSystemArgs;
   in {
-    inherit inputs;
+    inherit tackInputs;
 
     devShells = forEachSystem ({
       pkgs,
@@ -63,7 +61,7 @@
     });
 
     formatter = forEachSystem ({pkgs, ...}:
-      (import inputs.treefmt-nix).mkWrapper pkgs {
+      (import tackInputs.treefmt-nix).mkWrapper pkgs {
         projectRootFile = "flake.nix";
         programs.alejandra.enable = true;
       });
