@@ -20,7 +20,8 @@
     "semeru-jre-bin-25-x86-64-linux": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/{tag}/ibm-semeru-open-jre_x64_linux_{version}.tar.gz",
     "tack": "github:manic-systems/tack",
     "treefmt-nix": "github:numtide/treefmt-nix",
-    "umbriel": "github:noctalia-dev/umbriel"
+    "umbriel": "github:noctalia-dev/umbriel",
+    "xdg-desktop-portal-umbriel": "github:noctalia-dev/xdg-desktop-portal-umbriel"
   },
   "discord-rpc-lsp": {
     "type": "github",
@@ -211,12 +212,12 @@
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
-    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
-    "lastModified": 1796276933,
+    "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
+    "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
+    "lastModified": 1796678579,
     "archive": {
-      "hash": "sha256-IwN9U9obRPvfzMvLsJRhBwpgMRbDSq18J52Syk2QJtY=",
-      "outHash": "sha256-ul526tbm6y/yz3dSIzciJqqZl3VUxZSv0qmgyh2nEYE="
+      "hash": "sha256-AN2Ry8zcKoz5bADpDDLc25CbFubg3nHQBKznPu3N/BI=",
+      "outHash": "sha256-53vQ8WswJcq+zIVC/NjQJgZfSahympzgWAHS/+8y6oI="
     },
     "public": true
   },
@@ -231,6 +232,21 @@
       "hash": "sha256-LpwPAFeeovIyJOPi+tp/1k1iYydSxKzDLo8rA6zhGVs=",
       "outHash": "sha256-fAPRCR+13nhgAnfT6hebpfidaLFh+xBowCLr4UdZ8xg="
     },
+    "tag": "v1.0.0",
+    "version": "1.0.0"
+  },
+  "xdg-desktop-portal-umbriel": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "xdg-desktop-portal-umbriel",
+    "rev": "605ae52badf5895c9c7d9fc577fb152f2aed5896",
+    "narHash": "sha256-j74BuybejIxsnURWtjN0Ja6hZTaa3dRNfVlPfgvVl0g=",
+    "lastModified": 1796737064,
+    "archive": {
+      "hash": "sha256-6DXBupuy9NhsegFqLekDTM2jFVadDb/HTIKQA+cMK0Y=",
+      "outHash": "sha256-JlvrkeTIe0BsJPpJ1sBeDk4E3j001cKgUnmIRcBKpOM="
+    },
+    "public": true,
     "tag": "v1.0.0",
     "version": "1.0.0"
   }
