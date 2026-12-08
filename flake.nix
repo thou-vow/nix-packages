@@ -95,6 +95,7 @@
         steelix-attuned
         tack
         umbriel-attuned
+        xdg-desktop-portal-umbriel-attuned
       ]);
     };
 
