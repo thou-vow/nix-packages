@@ -58,6 +58,22 @@ in {
     doInstallCheck = false;
   });
 
+  luciole-attuned =
+    (pkgs.callPackage "${inputs.luciole}/nix/package.nix" {
+      stdenv = llvmLtoStdenv;
+    }).overrideAttrs (prevAttrs: {
+      mesonFlags =
+        prevAttrs.mesonFlags or []
+        ++ [
+          (lib.mesonBool "b_lto" true)
+          (lib.mesonOption "c_args" "-march=skylake")
+          (lib.mesonOption "cpp_args" "-march=skylake")
+        ];
+
+      doCheck = false;
+      doInstallCheck = false;
+    });
+
   mesa-attuned =
     (pkgs.mesa.override {
       stdenv = llvmLtoStdenv;
@@ -116,16 +132,21 @@ in {
     doInstallCheck = false;
   });
 
-  noctalia-attuned = (pkgs.noctalia.override {stdenv = llvmLtoStdenv;}).overrideAttrs (prevAttrs: {
-    mesonFlags =
-      prevAttrs.mesonFlags or []
-      ++ [
-        (lib.mesonBool "b_lto" true)
-        (lib.mesonOption "c_args" "-march=skylake")
-        (lib.mesonOption "cpp_args" "-march=skylake")
-        (lib.mesonEnable "tests" false)
-      ];
-  });
+  noctalia-attuned =
+    (pkgs.callPackage "${inputs.noctalia}/nix/package.nix" {
+      stdenv = llvmLtoStdenv;
+    }).overrideAttrs (prevAttrs: {
+      mesonFlags =
+        prevAttrs.mesonFlags or []
+        ++ [
+          (lib.mesonBool "b_lto" true)
+          (lib.mesonOption "c_args" "-march=skylake")
+          (lib.mesonOption "cpp_args" "-march=skylake")
+        ];
+
+      doCheck = false;
+      doInstallCheck = false;
+    });
 
   rust-analyzer-unwrapped-attuned = (attuneRust pkgs.rust-analyzer-unwrapped).overrideAttrs (prevAttrs: {
     env =
@@ -155,16 +176,35 @@ in {
       };
   });
 
-  umbriel-attuned = (pkgs.umbriel.override {stdenv = llvmLtoStdenv;}).overrideAttrs (prevAttrs: {
-    mesonFlags =
-      prevAttrs.mesonFlags or []
-      ++ [
-        (lib.mesonBool "b_lto" true)
-        (lib.mesonOption "c_args" "-march=skylake")
-        (lib.mesonOption "cpp_args" "-march=skylake")
-      ];
+  umbriel-attuned =
+    (pkgs.callPackage "${inputs.umbriel}/nix/package.nix" {
+      stdenv = llvmLtoStdenv;
+    }).overrideAttrs (prevAttrs: {
+      mesonFlags =
+        prevAttrs.mesonFlags or []
+        ++ [
+          (lib.mesonBool "b_lto" true)
+          (lib.mesonOption "c_args" "-march=skylake")
+          (lib.mesonOption "cpp_args" "-march=skylake")
+        ];
 
-    doCheck = false;
-    doInstallCheck = false;
-  });
+      doCheck = false;
+      doInstallCheck = false;
+    });
+
+  xdg-desktop-portal-umbriel-attuned =
+    (pkgs.callPackage "${inputs.xdg-desktop-portal-umbriel}/nix/package.nix" {
+      stdenv = llvmLtoStdenv;
+    }).overrideAttrs (prevAttrs: {
+      mesonFlags =
+        prevAttrs.mesonFlags or []
+        ++ [
+          (lib.mesonBool "b_lto" true)
+          (lib.mesonOption "c_args" "-march=skylake")
+          (lib.mesonOption "cpp_args" "-march=skylake")
+        ];
+
+      doCheck = false;
+      doInstallCheck = false;
+    });
 }

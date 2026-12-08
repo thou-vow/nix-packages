@@ -2,10 +2,6 @@
 recomposable = true
 
 
-[shorturls]
-gh = "github:{path}"
-
-
 [all_follow]
 nixpkgs = "nixpkgs"
 
@@ -20,7 +16,7 @@ group = "general"
 # Non-flakes
 
 [inputs.treefmt-nix]
-url = "gh:numtide/treefmt-nix"
+url = "github:numtide/treefmt-nix"
 type = "fetch"
 group = "general"
 
@@ -28,12 +24,12 @@ group = "general"
 # Packages
 
 [inputs.mocktail]
-url = "gh:komaruworld/mocktail"
+url = "github:komaruworld/mocktail"
 type = "fetch"
 group = "packages"
 
 [inputs.discord-rpc-lsp]
-url = "gh:zerootoad/discord-rpc-lsp"
+url = "github:zerootoad/discord-rpc-lsp"
 type = "fetch"
 tag = "{version}"
 group = "packages"
@@ -47,7 +43,7 @@ tags_from = "https://dawn.wine/dawn-winery/dwproton/releases"
 group = "packages"
 
 [inputs.faugus-launcher]
-url = "gh:Faugus/faugus-launcher"
+url = "github:Faugus/faugus-launcher"
 type = "fetch"
 tag = "{version}"
 group = "packages"
@@ -84,8 +80,20 @@ tag = "Oracle GraalVM {version}"
 tags_from = "https://docs.oracle.com/en/graalvm/jdk/25/docs/release-notes"
 group = "packages"
 
+[inputs.luciole]
+url = "github:noctalia-dev/luciole"
+type = "fetch"
+tag = "v{version}"
+group = "packages"
+
+[inputs.noctalia]
+url = "github:noctalia-dev/noctalia"
+type = "fetch"
+tag = "v{version}"
+group = "packages"
+
 [inputs.prismlauncher-cracked]
-url = "gh:Diegiwg/PrismLauncher-Cracked"
+url = "github:Diegiwg/PrismLauncher-Cracked"
 type = "fetch"
 tag = "{version}"
 group = "packages"
@@ -133,6 +141,19 @@ tag = "jdk-{version}"
 group = "packages"
 
 [inputs.tack]
-url = "gh:manic-systems/tack"
+url = "github:manic-systems/tack"
 type = "fetch"
 group = "packages"
+
+[inputs.umbriel]
+url = "github:noctalia-dev/umbriel"
+type = "fetch"
+tag = "v{version}"
+group = "packages"
+
+[inputs.xdg-desktop-portal-umbriel]
+url = "github:noctalia-dev/xdg-desktop-portal-umbriel"
+type = "fetch"
+tag = "v{version}"
+group = "packages"
+

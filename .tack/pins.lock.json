@@ -7,8 +7,10 @@
     "graalvm-oracle-21-x86-64-linux": "https://gds.oracle.com/download/graal/21/archive/graalvm-jdk-{version}_linux-x64_bin.tar.gz",
     "graalvm-oracle-25-aarch64-linux": "https://gds.oracle.com/download/graal/25/archive/graalvm-jdk-{version}_linux-aarch64_bin.tar.gz",
     "graalvm-oracle-25-x86-64-linux": "https://gds.oracle.com/download/graal/25/archive/graalvm-jdk-{version}_linux-x64_bin.tar.gz",
+    "luciole": "github:noctalia-dev/luciole",
     "mocktail": "github:komaruworld/mocktail",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
+    "noctalia": "github:noctalia-dev/noctalia",
     "prismlauncher-cracked": "github:Diegiwg/PrismLauncher-Cracked",
     "proton-cachyos-x86-64-linux": "https://github.com/CachyOS/proton-cachyos/releases/download/{tag}/proton-{tag}-x86_64.tar.xz",
     "proton-cachyos-x86-64-v3-linux": "https://github.com/CachyOS/proton-cachyos/releases/download/{tag}/proton-{tag}-x86_64_v3.tar.xz",
@@ -17,7 +19,8 @@
     "proton-wineland-x86-64-v3-linux": "https://github.com/nanomatters/proton-cachyos/releases/download/{tag}/proton-{tag}-x86_64_v3.tar.xz",
     "semeru-jre-bin-25-x86-64-linux": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/{tag}/ibm-semeru-open-jre_x64_linux_{version}.tar.gz",
     "tack": "github:manic-systems/tack",
-    "treefmt-nix": "github:numtide/treefmt-nix"
+    "treefmt-nix": "github:numtide/treefmt-nix",
+    "umbriel": "github:noctalia-dev/umbriel"
   },
   "discord-rpc-lsp": {
     "type": "github",
@@ -84,6 +87,20 @@
     "tag": "Oracle GraalVM 25.0.5.1",
     "version": "25.0.5.1"
   },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "cee9d89f85be28be2a7439f300edaccf13da9454",
+    "narHash": "sha256-xAcx7kw0XKDF33/76PbunuN19CEMWNm08Wsde/cvU48=",
+    "lastModified": 1796736817,
+    "archive": {
+      "hash": "sha256-7SziIxQGZHCxONs3DPfpvZyIyXWK9pFyx5vgNV2CNjY=",
+      "outHash": "sha256-DAlPcg4i8e0KlJAO1UUtNVxmAOTPIpu97NLzv/QDfzo="
+    },
+    "tag": "v1.1.0",
+    "version": "1.1.0"
+  },
   "mocktail": {
     "type": "github",
     "owner": "komaruworld",
@@ -103,6 +120,20 @@
     "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
     "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
     "lastModified": 1796087880
+  },
+  "noctalia": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia",
+    "rev": "e0a4374110154eda3c0d012f70a4e375f0f33a27",
+    "narHash": "sha256-cYii5OGvs1KscSM72T1zr0BuTxSM6OyaRiGtIzCTwxs=",
+    "lastModified": 1796736917,
+    "archive": {
+      "hash": "sha256-S7DVM03PB1Mz+4kBN0jlFxkqQzLfm0wgQYQ4EGU9XZc=",
+      "outHash": "sha256-UEEyAfwTFhfAsQiGInFXSg4yBc7npgw7p5AyJku+34M="
+    },
+    "tag": "v5.7.0",
+    "version": "5.7.0"
   },
   "prismlauncher-cracked": {
     "type": "github",
@@ -171,11 +202,10 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c13fa67a332494eb085c39b284a0766383fd6064",
-    "narHash": "sha256-b4cnnIxID/tmXyRJsAecDzMNky9jHiXsN7rNgAJ8Vg0=",
-    "lastModified": 1796270030,
-    "archive": null,
-    "public": true
+    "rev": "ddeb38a19587b5054a16ded40305b8984896ba2b",
+    "narHash": "sha256-iadHF9f6yQJQZpzGoK+1jls+yaGDZ/Ob6rpDVsbbH7c=",
+    "lastModified": 1796673811,
+    "archive": null
   },
   "treefmt-nix": {
     "type": "github",
@@ -189,5 +219,19 @@
       "outHash": "sha256-ul526tbm6y/yz3dSIzciJqqZl3VUxZSv0qmgyh2nEYE="
     },
     "public": true
+  },
+  "umbriel": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "umbriel",
+    "rev": "7bf60c5823f2bde80ea5878352dd399c1addbd62",
+    "narHash": "sha256-0/aLp/l3SK/QhtxaOtSSCa1pwCbmDiZQZPasCSR9QsI=",
+    "lastModified": 1796737058,
+    "archive": {
+      "hash": "sha256-LpwPAFeeovIyJOPi+tp/1k1iYydSxKzDLo8rA6zhGVs=",
+      "outHash": "sha256-fAPRCR+13nhgAnfT6hebpfidaLFh+xBowCLr4UdZ8xg="
+    },
+    "tag": "v1.0.0",
+    "version": "1.0.0"
   }
 }
