@@ -45,16 +45,16 @@
     "type": "github",
     "owner": "Faugus",
     "repo": "faugus-launcher",
-    "rev": "266c4bb49fceb802cdeac1c651c4dcee04a5cbf6",
-    "narHash": "sha256-HUuEpjq8r+4aZGqc0uHyssJKNldLBJLNr5/p749Tivg=",
-    "lastModified": 1796469795,
+    "rev": "a864738f52c8eb7f35e2f2c47d138097ea02aef5",
+    "narHash": "sha256-3f62pHgV1rVjQs5fldXgAFg2I46Y1lMtlACh2v/MXEU=",
+    "lastModified": 1796902298,
     "archive": {
-      "hash": "sha256-2a5T7DYotmwFEEynx6OOwO8NzN5UFg7+rGwKfJ6clBA=",
-      "outHash": "sha256-6y1G1aToXZ4woEQUVF9ZsIDLsRoNkUF1/N2KX4QMKWU="
+      "hash": "sha256-skK6LY8XgEAfaD3zTX64u9+d9dXpbPOppWIv01ynMZM=",
+      "outHash": "sha256-EWz7t+AU10B9rf7/kgxFP31bS+YpjMsBtM0OpCgvZqI="
     },
     "public": true,
-    "tag": "2.6.3",
-    "version": "2.6.3"
+    "tag": "2.6.4",
+    "version": "2.6.4"
   },
   "graalvm-oracle-21-aarch64-linux": {
     "type": "fixed",
