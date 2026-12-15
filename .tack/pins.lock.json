@@ -35,11 +35,11 @@
   },
   "dwproton-x86-64-linux": {
     "type": "fixed",
-    "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-18/dwproton-11.0-18-x86_64.tar.xz",
-    "sha256": "sha256-v6SmNCI40LiKuViNo/1R7GljcAjf2CwuJ3WkOOGeUpA=",
+    "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-19/dwproton-11.0-19-x86_64.tar.xz",
+    "sha256": "sha256-4Wqnzm5Rh1HheTGRtztIU3WExtorJnwTDSOvv1NV50s=",
     "unpack": "tarball",
-    "tag": "dwproton-11.0-18",
-    "version": "11.0-18"
+    "tag": "dwproton-11.0-19",
+    "version": "11.0-19"
   },
   "faugus-launcher": {
     "type": "github",
@@ -92,15 +92,16 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "cee9d89f85be28be2a7439f300edaccf13da9454",
-    "narHash": "sha256-xAcx7kw0XKDF33/76PbunuN19CEMWNm08Wsde/cvU48=",
-    "lastModified": 1796736817,
+    "rev": "0005e9057087d3924fe3b6f061bb8d81057f8e19",
+    "narHash": "sha256-OrLo4gV0JF9kNYSeZpy0Vk8KW3YjuUJMsdZsdd/wTZQ=",
+    "lastModified": 1797257131,
     "archive": {
-      "hash": "sha256-7SziIxQGZHCxONs3DPfpvZyIyXWK9pFyx5vgNV2CNjY=",
-      "outHash": "sha256-DAlPcg4i8e0KlJAO1UUtNVxmAOTPIpu97NLzv/QDfzo="
+      "hash": "sha256-9iV1J8BnHpmbUG/2LzfkTy2OVzCOs4YNVvg5k8OaI98=",
+      "outHash": "sha256-wwrbZTh6rhUU25uqAmfBta28fyYYn1pVzRh0/E8w+As="
     },
-    "tag": "v1.1.0",
-    "version": "1.1.0"
+    "public": true,
+    "tag": "v1.2.0",
+    "version": "1.2.0"
   },
   "mocktail": {
     "type": "github",
@@ -126,15 +127,16 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "e0a4374110154eda3c0d012f70a4e375f0f33a27",
-    "narHash": "sha256-cYii5OGvs1KscSM72T1zr0BuTxSM6OyaRiGtIzCTwxs=",
-    "lastModified": 1796736917,
+    "rev": "102ad37c506cfa11607b041bb1f32e9c1cac1b36",
+    "narHash": "sha256-1Osaq+yF35yA671/SF37JNG2DXWeAKyj2Gpc/7yesyc=",
+    "lastModified": 1797257335,
     "archive": {
-      "hash": "sha256-S7DVM03PB1Mz+4kBN0jlFxkqQzLfm0wgQYQ4EGU9XZc=",
-      "outHash": "sha256-UEEyAfwTFhfAsQiGInFXSg4yBc7npgw7p5AyJku+34M="
+      "hash": "sha256-R337mrAkfeb5VztYo0cdjiYpDQVS/OkxiJaAe4eENQs=",
+      "outHash": "sha256-yPe3n3k55Ax9CjZJ+ABjc62hwbnfjiSF1VvK4hVDi4Q="
     },
-    "tag": "v5.7.0",
-    "version": "5.7.0"
+    "public": true,
+    "tag": "v5.8.0",
+    "version": "5.8.0"
   },
   "prismlauncher-cracked": {
     "type": "github",
@@ -169,11 +171,11 @@
   },
   "proton-ge-x86-64-linux": {
     "type": "fixed",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-18/GE-Proton11-18-x86_64.tar.gz",
-    "sha256": "sha256-EmznrAZf7ZojnhGQ5RjQZduS3dYu83rbsH1MT3eiIc4=",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-19/GE-Proton11-19-x86_64.tar.gz",
+    "sha256": "sha256-hPipBrO/BZdIkFDdxwnyBboTZo3r60EuJskhZ1uHf58=",
     "unpack": "tarball",
-    "tag": "GE-Proton11-18",
-    "version": "11-18"
+    "tag": "GE-Proton11-19",
+    "version": "11-19"
   },
   "proton-wineland-x86-64-linux": {
     "type": "fixed",
@@ -226,29 +228,30 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "7bf60c5823f2bde80ea5878352dd399c1addbd62",
-    "narHash": "sha256-0/aLp/l3SK/QhtxaOtSSCa1pwCbmDiZQZPasCSR9QsI=",
-    "lastModified": 1796737058,
+    "rev": "612abd99c7713c36c07567bd1126533b5c75dc48",
+    "narHash": "sha256-4lknZohnqxrnUgMvnxrdS9t2eUaJhp6aNgzhd8441Jo=",
+    "lastModified": 1797257263,
     "archive": {
-      "hash": "sha256-LpwPAFeeovIyJOPi+tp/1k1iYydSxKzDLo8rA6zhGVs=",
-      "outHash": "sha256-fAPRCR+13nhgAnfT6hebpfidaLFh+xBowCLr4UdZ8xg="
+      "hash": "sha256-B+AJv6TgKGo0OAXaFPJHlye51Kbwfbe6AczQqjdezoU=",
+      "outHash": "sha256-lCOoyanHbW+RM6vg68NBOyjQSyIwV+VCZU+jBz7Cw70="
     },
-    "tag": "v1.0.0",
-    "version": "1.0.0"
+    "public": true,
+    "tag": "v1.1.0",
+    "version": "1.1.0"
   },
   "xdg-desktop-portal-umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "xdg-desktop-portal-umbriel",
-    "rev": "605ae52badf5895c9c7d9fc577fb152f2aed5896",
-    "narHash": "sha256-j74BuybejIxsnURWtjN0Ja6hZTaa3dRNfVlPfgvVl0g=",
-    "lastModified": 1796737064,
+    "rev": "dc36ea11c476aff7d25521b1f33c0f47949fcacf",
+    "narHash": "sha256-fjZHuFWqEYe0ZxqZ+L/wP+nWKnvlpijvjmOw/y0ap7E=",
+    "lastModified": 1797257219,
     "archive": {
-      "hash": "sha256-6DXBupuy9NhsegFqLekDTM2jFVadDb/HTIKQA+cMK0Y=",
-      "outHash": "sha256-JlvrkeTIe0BsJPpJ1sBeDk4E3j001cKgUnmIRcBKpOM="
+      "hash": "sha256-3X/DWFU1HccCKQz3itx3MVo9bSOy3F9NtMvl4YZj/u4=",
+      "outHash": "sha256-4TE7qQQ3i2Al9RFB2+gaNBw1SdIxVQOM6UVJXr4vXvQ="
     },
     "public": true,
-    "tag": "v1.0.0",
-    "version": "1.0.0"
+    "tag": "v1.1.0",
+    "version": "1.1.0"
   }
 }
