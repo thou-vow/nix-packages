@@ -45,16 +45,16 @@
     "type": "github",
     "owner": "Faugus",
     "repo": "faugus-launcher",
-    "rev": "a864738f52c8eb7f35e2f2c47d138097ea02aef5",
-    "narHash": "sha256-3f62pHgV1rVjQs5fldXgAFg2I46Y1lMtlACh2v/MXEU=",
-    "lastModified": 1796902298,
+    "rev": "312b2bda3eed9a22fbb05ba05c2fb00560d3fc6a",
+    "narHash": "sha256-KBe8JXKuhn5jMlKEDnZgvWcZXdnxgx2k+pIwcDdQDRw=",
+    "lastModified": 1797336925,
     "archive": {
-      "hash": "sha256-skK6LY8XgEAfaD3zTX64u9+d9dXpbPOppWIv01ynMZM=",
-      "outHash": "sha256-EWz7t+AU10B9rf7/kgxFP31bS+YpjMsBtM0OpCgvZqI="
+      "hash": "sha256-snWhwO3MrQvtVJktW+3zeiNr1j52GD7mmNnwVb/8XlA=",
+      "outHash": "sha256-np7GlM/JUKltwQrIo4MDn6Ll/AWWXjne47KRCuvp99k="
     },
     "public": true,
-    "tag": "2.6.4",
-    "version": "2.6.4"
+    "tag": "2.6.5",
+    "version": "2.6.5"
   },
   "graalvm-oracle-21-aarch64-linux": {
     "type": "fixed",
@@ -118,10 +118,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.zst?lastModified=1796840808&rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
-    "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-    "narHash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk=",
-    "lastModified": 1796840808
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1142255.39b5f66b5e5b/nixexprs.tar.zst?lastModified=1797189117&rev=39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+    "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+    "narHash": "sha256-zsKOzohNknKI3FfrbWAdSFvq2di/VyGUHtca4IMzQO8=",
+    "lastModified": 1797189117
   },
   "noctalia": {
     "type": "github",
