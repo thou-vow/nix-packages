@@ -118,10 +118,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.zst?lastModified=1797333387&rev=0e38b80e89954d74990f056730ca713b6d95cdd6",
-    "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
-    "narHash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=",
-    "lastModified": 1797333387
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+    "lastModified": 1797460341
   },
   "noctalia": {
     "type": "github",
@@ -195,11 +195,11 @@
   },
   "semeru-jre-bin-25-x86-64-linux": {
     "type": "fixed",
-    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.0/ibm-semeru-open-jre_x64_linux_25.0.5.0.tar.gz",
-    "sha256": "sha256-3q0npwiiuEPtB4e3/OuS/tBCRXGEdNpRV3WZGD5UqVg=",
+    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.10/ibm-semeru-open-jre_x64_linux_25.0.5.10.tar.gz",
+    "sha256": "sha256-XAbAcsqM3Ei4Xha2WhCp4zwqtKF2mxxj6c+p4RvuSeQ=",
     "unpack": "tarball",
-    "tag": "jdk-25.0.5.0",
-    "version": "25.0.5.0"
+    "tag": "jdk-25.0.5.10",
+    "version": "25.0.5.10"
   },
   "tack": {
     "type": "github",
