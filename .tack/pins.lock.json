@@ -205,9 +205,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c1b75483b4dee11764b2e0afbd356c433926ce61",
-    "narHash": "sha256-0/hW7AIoKrs6n0FARvUkYEjOtp2aiK3hzg6ONbPn66k=",
-    "lastModified": 1797469642,
+    "rev": "9c920dc8906f9601065ee43f28672a4c16635b70",
+    "narHash": "sha256-U/CPLXRS5vsNLKGJz1OxwtF5lL1FtoL8Z7S4/agvSRU=",
+    "lastModified": 1797781091,
     "archive": null,
     "public": true
   },
