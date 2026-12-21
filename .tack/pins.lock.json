@@ -35,11 +35,11 @@
   },
   "dwproton-x86-64-linux": {
     "type": "fixed",
-    "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-19/dwproton-11.0-19-x86_64.tar.xz",
-    "sha256": "sha256-4Wqnzm5Rh1HheTGRtztIU3WExtorJnwTDSOvv1NV50s=",
+    "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-20/dwproton-11.0-20-x86_64.tar.xz",
+    "sha256": "sha256-FmdHp5LhgDDHYp2V8GN+4PB+Rn5SKQyvyFjXE9bl2TQ=",
     "unpack": "tarball",
-    "tag": "dwproton-11.0-19",
-    "version": "11.0-19"
+    "tag": "dwproton-11.0-20",
+    "version": "11.0-20"
   },
   "faugus-launcher": {
     "type": "github",
@@ -205,9 +205,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "9c920dc8906f9601065ee43f28672a4c16635b70",
-    "narHash": "sha256-U/CPLXRS5vsNLKGJz1OxwtF5lL1FtoL8Z7S4/agvSRU=",
-    "lastModified": 1797781091,
+    "rev": "1b6636b17927411eb72786824c9af72eccc380fc",
+    "narHash": "sha256-t7rEsteYsjubqro0/5aRFT97Ny4NQu4LDlp8VP88oLs=",
+    "lastModified": 1797867960,
     "archive": null,
     "public": true
   },
