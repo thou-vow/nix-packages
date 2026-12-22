@@ -179,19 +179,19 @@
   },
   "proton-wineland-x86-64-linux": {
     "type": "fixed",
-    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261217/proton-wineland-11.0-20261217-x86_64.tar.xz",
-    "sha256": "sha256-cjngfw6bO5n4t4RUJrWXSIfng/6VakgcMtdhFBb/1po=",
+    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261222/proton-wineland-11.0-20261222-x86_64.tar.xz",
+    "sha256": "sha256-aN1o1yMxdctiT+yPXmpqTxpRRRq7xWikHjnRZ4ANWyo=",
     "unpack": "tarball",
-    "tag": "wineland-11.0-20261217",
-    "version": "11.0-20261217"
+    "tag": "wineland-11.0-20261222",
+    "version": "11.0-20261222"
   },
   "proton-wineland-x86-64-v3-linux": {
     "type": "fixed",
-    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261217/proton-wineland-11.0-20261217-x86_64_v3.tar.xz",
-    "sha256": "sha256-vAxBtfxD8dSTtaEiBHnBuJ3710KqQsZ8j2auqKbmps4=",
+    "url": "https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261222/proton-wineland-11.0-20261222-x86_64_v3.tar.xz",
+    "sha256": "sha256-tyM6dezD5KXu60N9y0N6n78bwh71qiuUkS4/wB78sts=",
     "unpack": "tarball",
-    "tag": "wineland-11.0-20261217",
-    "version": "11.0-20261217"
+    "tag": "wineland-11.0-20261222",
+    "version": "11.0-20261222"
   },
   "semeru-jre-bin-25-x86-64-linux": {
     "type": "fixed",
