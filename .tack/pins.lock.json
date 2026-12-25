@@ -118,10 +118,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-    "lastModified": 1797460341
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst?lastModified=1798133650&rev=cdaea047fcab9e534ffff5011e32872ec500665d",
+    "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+    "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
+    "lastModified": 1798133650
   },
   "noctalia": {
     "type": "github",
